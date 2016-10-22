@@ -6,11 +6,12 @@ The main aim of this application is integrating data by using two rest services 
 
 I created Java servlet application by using
 
-REST Services: REST stands for Representational State Transfer. It is primarily used
+**REST Services:** REST stands for Representational State Transfer. It is primarily used
 to build web services that are lightweight, maintainable and scalable.
 Here I integrated food and weather data by using rest services. By using foresquare
 api, I got food details. And for weather details I used Openweather api.
-Junit: It it a unit testing framework for the Java programming language. By using
+
+**Junit:** It it a unit testing framework for the Java programming language. By using
 Junit I tested the classes.
 Languages used are Java Servlets and junit. Softwares used are Eclipse and Apache Tomcat
 
