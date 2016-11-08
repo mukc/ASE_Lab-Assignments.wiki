@@ -2,6 +2,10 @@
 
 An Web Application to perform CRUD operation in MongoDB is created.
 
+### **AWS Link:**
+
+http://sample-env.6phi2z6xu8.us-west-2.elasticbeanstalk.com/main.html#/
+
 Here is how it looks !!
 
 ### Login Page: 
